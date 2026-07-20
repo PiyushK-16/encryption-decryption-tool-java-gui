@@ -1,0 +1,6 @@
+This is a sample text file used to test the file encryption and
+decryption features of the Encryption Decryption Tool.
+
+Do not put real private or sensitive data in this file. It exists
+only to demonstrate that the tool can encrypt a file into ciphertext
+and later restore the exact original bytes using the correct password.
